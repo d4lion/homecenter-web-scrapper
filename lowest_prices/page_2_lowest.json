@@ -1,0 +1,41 @@
+{
+  "page": 2,
+  "lowest_price": {
+    "productId": "3015263",
+    "displayName": "Televisor Hyundai 32\" Hyled3257rim Smart Tv Roku",
+    "price": 602900,
+    "url": "https://www.homecenter.com.co/homecenter-co/product/3015263"
+  },
+  "top_5": [
+    {
+      "productId": "3015263",
+      "displayName": "Televisor Hyundai 32\" Hyled3257rim Smart Tv Roku",
+      "price": 602900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/3015263"
+    },
+    {
+      "productId": "3016701",
+      "displayName": "Televisor Hisense 32 Pulgadas Led Hd Smart Tv",
+      "price": 652900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/3016701"
+    },
+    {
+      "productId": "776389",
+      "displayName": "Televisor Hyundai 32\" Hyled3257rim Smart Tv Roku",
+      "price": 709900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/776389"
+    },
+    {
+      "productId": "620975",
+      "displayName": "Televisor samsung 32\" hd un32t4300",
+      "price": 734900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/620975"
+    },
+    {
+      "productId": "769119",
+      "displayName": "Televisor Caixun 40\" Fhd Smart Tv C40Vjfz Tv Negro",
+      "price": 745900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/769119"
+    }
+  ]
+}

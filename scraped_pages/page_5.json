@@ -1,0 +1,43 @@
+{
+  "data": {
+    "categoryRedirectUrl": "/category/cat370010/tecnologia-y-television/",
+    "results": []
+  },
+  "categoryData": {
+    "results": {
+      "id": "cat740116",
+      "displayName": "Televisores y Smart TV",
+      "defaultParentCategoryId": "cat370010",
+      "metaTitle": "",
+      "metaKeywords": [],
+      "metaDescription": "",
+      "isRootCategory": "false",
+      "isPublished": "true",
+      "breadcrumbs": [
+        {
+          "categoryId": "cat10374",
+          "name": "Electrohogar, Tecnología y Climatización",
+          "isRootCategory": true
+        },
+        {
+          "categoryId": "cat370010",
+          "name": "Tecnología y Televisión",
+          "isRootCategory": false
+        },
+        {
+          "categoryId": "cat740116",
+          "name": "Televisores y Smart TV",
+          "isRootCategory": false
+        }
+      ]
+    },
+    "config": {
+      "view": "list",
+      "isLanding": false,
+      "seo": {
+        "title": "Ahorra en Compra Televisores y Smart TV | Homecenter",
+        "description": "Compra en línea Televisores y Smart TV en Homecenter. Disfruta imagen HD, 4K y más. Envío o retiro. Pagos con tarjeta, CMR, Baloto o Efecty."
+      }
+    }
+  }
+}

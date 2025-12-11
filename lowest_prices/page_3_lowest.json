@@ -1,0 +1,41 @@
+{
+  "page": 3,
+  "lowest_price": {
+    "productId": "3015092",
+    "displayName": "Televisor Samsung 32'' Led Smart Tv Hd Tv Un32h5000fkxzl",
+    "price": 734900,
+    "url": "https://www.homecenter.com.co/homecenter-co/product/3015092"
+  },
+  "top_5": [
+    {
+      "productId": "3015092",
+      "displayName": "Televisor Samsung 32'' Led Smart Tv Hd Tv Un32h5000fkxzl",
+      "price": 734900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/3015092"
+    },
+    {
+      "productId": "3039006",
+      "displayName": "Televisor Hisense 50 Pulgadas",
+      "price": 1359900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/3039006"
+    },
+    {
+      "productId": "784311",
+      "displayName": "Tv Lg 50\" 4k Uhd Led Smart Tv 50ut8050psb",
+      "price": 1579900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/784311"
+    },
+    {
+      "productId": "3039005",
+      "displayName": "Televisor Lg 50 Pulgadas Ai 4k Smart Tv 2025",
+      "price": 1579900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/3039005"
+    },
+    {
+      "productId": "3016451",
+      "displayName": "Televisor Samsung 50\" Crystal 4k Ultra Uhd Led Smart Tv Un50u8000fkxzl",
+      "price": 1609900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/3016451"
+    }
+  ]
+}

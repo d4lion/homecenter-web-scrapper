@@ -1,0 +1,41 @@
+{
+  "page": 1,
+  "lowest_price": {
+    "productId": "904186",
+    "displayName": "Televisor Smart TV 32 Pulgadas HD TV32HEL2F4 Negro",
+    "price": 519900,
+    "url": "https://www.homecenter.com.co/homecenter-co/product/904186"
+  },
+  "top_5": [
+    {
+      "productId": "904186",
+      "displayName": "Televisor Smart TV 32 Pulgadas HD TV32HEL2F4 Negro",
+      "price": 519900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/904186"
+    },
+    {
+      "productId": "779670",
+      "displayName": "Televisor 32 Pulgadas LED HD 32K88 T2 Negro",
+      "price": 519900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/779670"
+    },
+    {
+      "productId": "769118",
+      "displayName": "Televisor Caixun 32\" Hd Smart Tv C32vjhz Negro",
+      "price": 547900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/769118"
+    },
+    {
+      "productId": "3040607",
+      "displayName": "Televisor Motorola 32\" Hd Smart Tv Dolby Audio Hdr 10",
+      "price": 599900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/3040607"
+    },
+    {
+      "productId": "3040813",
+      "displayName": "Televisor 32 Pulgadas Challenger Led 32kg90 Bt T2",
+      "price": 599900,
+      "url": "https://www.homecenter.com.co/homecenter-co/product/3040813"
+    }
+  ]
+}
